@@ -1,0 +1,1 @@
+# quality-tmdb.js
